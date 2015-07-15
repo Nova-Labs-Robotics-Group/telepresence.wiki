@@ -34,7 +34,7 @@ Another implementation
 And another
 [diy telepresence robotics mobile video chat](http://hacknmod.com/hack/diy-telepresence-robotics-mobile-video-chat/
 ) 
-[android controlled roomba telepresence robot demo/](http://rettgergalactic.com/blog/2013/02/android-controlled-roomba-telepresence-robot-demo/)
+[android controlled roomba telepresence robot demo](http://rettgergalactic.com/blog/2013/02/android-controlled-roomba-telepresence-robot-demo/)
  
 ### MAYA telepresence robot
 Has good info on charging mods. Also was good idea to use Aluminum trash can or similar for robot body. A tour around Target/Walmart/Dollar store will probably find a cheap cylinder that  can be repurposed.
